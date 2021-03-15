@@ -4,8 +4,8 @@
  
 Answering the question:
 Which is better:
-a) Output a single .dll that contains both the original driver and the utility functions in a single dll
-b) Create a separate dll, users link with both dlls.
+1. Output a single .dll that contains both the original driver and the utility functions in a single dll
+2. Create a separate dll, users link with both dlls.
 
 We have the following alternatives:
 1. Completely Separate DLLs, with the same functions signatures (interface).
