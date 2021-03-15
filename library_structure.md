@@ -12,6 +12,12 @@ We have the following alternatives:
 2. One DLL has both, with a different function name for every implementation, e.g. with a prefix "test_".
 3. One DLL has both, with a parameter in every function's argument to determine the mode, test or live.
 
+### Comparison
+| Topic | Separate DLL | Single DLL, Different Functions | Single DLL, Single Function |
+| ------------- | ------------- | ------------- | ------------- |
+| Coding Complexity |
+| Usage Complexity |
+
 ### xhptdc8_manager Structure
 In the utility interface, including the driver original source code is not preferred for the following reasons:
 1. Intellectual Properties.
