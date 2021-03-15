@@ -17,5 +17,9 @@ In the utility interface, including the driver original source code is not prefe
 1. Intellectual Properties.
 2. Confusion.
 
+### Objects/Files To Be Shared Any Way
+1. Resource File. Including all the error messages returned by the driver, supporting multi-languages.
+2.  
+
 The alternative is to create a "dummy" structure and use it.
 
