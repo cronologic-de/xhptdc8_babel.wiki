@@ -14,5 +14,30 @@ The following are prerequisite for the Windows environment for the script to run
 
 ## Steps 
 1. Run PowerShell as an administrator 
-2. Locate the directory where "build_ms.ps1" script is located, should be under <your repository>\xhptdc8_babel\dummy
+2. Locate the directory where "build_ms.ps1" script is located, should be under _your repository_\xhptdc8_babel\dummy
 3. Run the script
+
+## Generated Libraries Location
+When generated successfully, the dummy libraries will be found as following:
+| File | Build | Location |
+| ---- | ----- | -------- |
+| xHPTDC8_dummy.dll | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xHPTDC8_dummy.dll | x86 Output  | _your repository_\xhptdc8_babel\lib\x86 |
+| xHPTDC8_dummy.lib | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xHPTDC8_dummy.lib | x86 Output  | _your repository_\xhptdc8_babel\lib\x86 |
+| xHPTDC8_dummy.dll | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xHPTDC8_dummy.dll | x64 Output  | _your repository_xhptdc8_babel\lib\x64 |
+| xHPTDC8_dummy.lib | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xHPTDC8_dummy.lib | x64 Output  | _your repository_\xhptdc8_babel\lib\x64 |
+
+## Build Using Microsoft Visual Studio
+
+### Prerequisites
+1. Microsoft Visual Studio 2019 or later is installed
+
+## Steps 
+1. Locate the directory where "xhptdc8_dummy.sln" solution file is located, should be under <your repository>\xhptdc8_babel\dummy\msvscpp
+2. Open the solution file using MS Visual Studio
+3. From MS Visual Studio, select configuration "Release" and platform "x86", then build the solution. 
+4. From MS Visual Studio, select configuration "Release" and platform "x64", then build the solution. 
+
