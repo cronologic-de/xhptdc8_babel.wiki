@@ -36,7 +36,7 @@ When generated successfully, the dummy libraries will be found as following:
 1. Microsoft Visual Studio 2019 or later is installed
 
 ### Steps 
-1. Locate the directory where "xhptdc8_dummy.sln" solution file is located, should be under <your repository>\xhptdc8_babel\dummy\msvscpp
+1. Locate the directory where "xhptdc8_dummy.sln" solution file is located, should be under _your repository_\xhptdc8_babel\dummy\msvscpp
 2. Open the solution file using MS Visual Studio
 3. From MS Visual Studio, select configuration "Release" and platform "x86", then build the solution. 
 4. From MS Visual Studio, select configuration "Release" and platform "x64", then build the solution. 
