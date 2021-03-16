@@ -41,3 +41,11 @@ When generated successfully, the dummy libraries will be found as following:
 3. From MS Visual Studio, select configuration "Release" and platform "x86", then build the solution. 
 4. From MS Visual Studio, select configuration "Release" and platform "x64", then build the solution. 
 
+## Generated Libraries Location
+When generated successfully, the dummy libraries will be found as following:
+| File | Build | Location |
+| ---- | ----- | -------- |
+| xHPTDC8_dummy.dll | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xHPTDC8_dummy.lib | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xHPTDC8_dummy.dll | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xHPTDC8_dummy.lib | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
