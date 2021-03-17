@@ -21,14 +21,14 @@ The following are prerequisite for the Windows environment for the script to run
 When generated successfully, the dummy libraries will be found as following:
 | File | Build | Location |
 | ---- | ----- | -------- |
-| xHPTDC8_dummy.dll | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
-| xHPTDC8_dummy.dll | x86 Output  | _your repository_\xhptdc8_babel\lib\x86 |
-| xHPTDC8_dummy.lib | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
-| xHPTDC8_dummy.lib | x86 Output  | _your repository_\xhptdc8_babel\lib\x86 |
-| xHPTDC8_dummy.dll | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
-| xHPTDC8_dummy.dll | x64 Output  | _your repository_xhptdc8_babel\lib\x64 |
-| xHPTDC8_dummy.lib | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
-| xHPTDC8_dummy.lib | x64 Output  | _your repository_\xhptdc8_babel\lib\x64 |
+| xhptdc8_driver.dll | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xhptdc8_driver.dll | x86 Output  | _your repository_\xhptdc8_babel\lib\x86dummy |
+| xhptdc8_driver.lib | x86 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xhptdc8_driver.lib | x86 Output  | _your repository_\xhptdc8_babel\lib\x86dummy |
+| xhptdc8_driver_64.dll | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xhptdc8_driver_64.dll | x64 Output  | _your repository_xhptdc8_babel\lib\x64dummy |
+| xhptdc8_driver_64.lib | x64 MSBuild | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xhptdc8_driver_64.lib | x64 Output  | _your repository_\xhptdc8_babel\lib\x64dummy |
 
 ## Build Using Microsoft Visual Studio
 
@@ -45,7 +45,7 @@ When generated successfully, the dummy libraries will be found as following:
 When generated successfully, the dummy libraries will be found as following:
 | File | Build | Location |
 | ---- | ----- | -------- |
-| xHPTDC8_dummy.dll | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
-| xHPTDC8_dummy.lib | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
-| xHPTDC8_dummy.dll | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
-| xHPTDC8_dummy.lib | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xhptdc8_driver.dll | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xhptdc8_driver.lib | x86 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\Release |
+| xhptdc8_driver_64.dll | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
+| xhptdc8_driver_64.lib | x64 | _your repository_\xhptdc8_babel\dummy\msvscpp\msvscpp\x64\Release |
