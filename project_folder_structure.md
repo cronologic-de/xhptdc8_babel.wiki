@@ -10,7 +10,7 @@
     ├── include/    # All (shared) headers that can be used by other projects in the library 
     ├── bin/        # Binary output of the project, mainly built using github actions 
     ├── docs/       # Documentation 
-    ├── msvscpp/    # Microsoft Visual Studio Solution that gathers ALL projects of the Library and supplementary projects 
+    ├── msvscpp/    # Microsoft Visual Studio Solution gathers ALL projects of the Library and supplementary projects 
     ├── toolN/      # "ToolN Project Folder" of any other tool that builds C++ code 
     └── README.md   # Readme file 
 
