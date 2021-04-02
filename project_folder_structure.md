@@ -2,11 +2,11 @@
 ## Layout 
     ./util          # util "Library Main Folder" that gathers Library projects: Library and supplementary projects
     ├── util/       # util "Library Project" files
-    ├──   src/      # util source code that can be built using any C++ IDE/tool 
-    ├──   msvscpp/  # Microsoft Visual Studio Project/Solution files  
+    |   ├── src/    # util source code that can be built using any C++ IDE/tool 
+    |   └── msvscpp/# Microsoft Visual Studio Project/Solution files  
     ├── projectN/   # Supplementary "ProjectN" (e.g. util_test) 
-    ├──   src/      # ProjectN "Source Code" that can be built using any C++ IDE/tool
-    ├──   msvscpp/  # Microsoft Visual Studio Project/Solution files 
+    |   ├── src/    # ProjectN "Source Code" that can be built using any C++ IDE/tool
+    |   └── msvscpp/# Microsoft Visual Studio Project/Solution files 
     ├── include/    # All (shared) headers that can be used by other projects in the library 
     ├── bin/        # Binary output of the project, mainly built using github actions 
     ├── docs/       # Documentation 
