@@ -13,9 +13,30 @@ Just run from Windows command line:
 .\xhptdc8_info_64.exe
 ```
 
-# Command-line Options
+# Command-line Options 
+## Usage
 
-## Nothing specified 
+```CMD
+Command:
+  xhptdc8_info_64.exe [TDC] [Flags]
+Usage:
+  [TDC]   is either an integer as the index of the TDC, or a serial number of the TDC
+  [Flags] Can be one or more of the following flags:
+          -tdc=[TDC]    is either an integer as the index of the TDC, or a serial number of the TDC
+          -v            show size and version information for all selected structures
+          -static       show static_info
+          -temp         show temperature_info
+          -temperature  show_temperature_info
+          -fast         show fast_info
+          -param        show param_info
+          -clock        show clock_info
+          -all          show all infos structures
+          -h            show this help
+          -d            output requested data in JSON only with no headers
+```
+
+## Examples
+### Nothing specified 
 If nothing is passed to the application command line, then the following will be displayed:
 1. All installed devices serials, sorted by serial number.
 2. Help about the command line options.
@@ -83,7 +104,7 @@ static_info of xHPTDC8 serial 21.108 at index 0
 -----------------------------------------------------------------------------
 ```
 
-## TDC is specified with no other option
+### TDC is specified with no other option
 If only a TDC is specified with no other options, then the following will be displayed:
 1. All xHPTDC8 are listed, sorted by serial number.
 2. Only static info of the selected board is displayed.
@@ -131,7 +152,7 @@ static_info of xHPTDC8 serial 21.108 at index 0
 -----------------------------------------------------------------------------
 ```
 
-## TDC is specified with one structure
+### TDC is specified with one structure
 If a TDC is specified with one structure (e.g. _fast_info_), then the following will be displayed:
 1. All xHPTDC8 are listed, sorted by serial number.
 2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed.
@@ -165,7 +186,7 @@ fast_info of xHPTDC8 serial 21.108 at index 0
 -----------------------------------------------------------------------------
 ```
 
-## TDC is specified with one structure, and with `-v`
+### TDC is specified with one structure, and with `-v`
 If a TDC is specified with one structure (e.g. _fast_info_), then the following will be displayed:
 1. All xHPTDC8 are listed, sorted by serial number.
 2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed, with `size` and `version` displayed.
@@ -201,7 +222,7 @@ fast_info of xHPTDC8 serial 21.108 at index 0
 -----------------------------------------------------------------------------
 ```
 
-## TDC is specified with `-all`
+### TDC is specified with `-all`
 If a TDC is specified with one structure (e.g. _fast_info_), then the following will be displayed:
 1. All xHPTDC8 are listed, sorted by serial number.
 2. All the information of the selected structure are displayed.
