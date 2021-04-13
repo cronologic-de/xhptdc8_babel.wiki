@@ -1,8 +1,17 @@
 # About
 Illustrates how to use the info tool `xhptdc_info.exe`.
 
-# Building the Project
+# Build the Project
 If you want to build the project, please refer to [Info-Tool ReadMe](https://github.com/cronologic-de/xhptdc8_babel/blob/main/go/info/src-cgo/README.md).
+
+# Run the Application
+## Prerequisites
+1. `xhptdc8_driver_64.DLL` is either on the %PATH% of the system, or in the same folder of `xhptdc8_info_64.exe`
+## Run
+Just run from Windows command line:
+```CMD
+.\xhptdc8_info_64.exe
+```
 
 # Command-line Options
 
@@ -13,7 +22,7 @@ If nothing is passed to the application command line, then the following will be
 3. Static information of all TDC(s) installed.
 For instance:
 ```CMD
->.\xhptdc8_info.exe
+>.\xhptdc8_info_64.exe
 ```
 
 The following will be displayed:
@@ -28,7 +37,7 @@ Installed Devices Serials for 1 TDC(s):
 
 About the application
 Command:
-  xhptdc8_info.exe [TDC] [Flags]
+  xhptdc8_info_64.exe [TDC] [Flags]
 Usage:
   [TDC]   is either an integer as the index of the TDC, or a serial number of the TDC
   [Flags] Can be one or more of the following flags:
@@ -82,11 +91,11 @@ If only a TDC is specified with no other options, then the following will be dis
 For instance:
 Using TDC inde:
 ```CMD
->.\xhptdc8_info.exe -tdc=0
+>.\xhptdc8_info_64.exe -tdc=0
 ```
 or, using TDC serial number: 
 ```CMD
->.\xhptdc8_info.exe -tdc=21.108
+>.\xhptdc8_info_64.exe -tdc=21.108
 ```
 
 The following is displayed:
@@ -130,7 +139,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 For instance:
 Using TDC inde:
 ```CMD
->.\xhptdc8_info.exe -tdc=0 -fast
+>.\xhptdc8_info_64.exe -tdc=0 -fast
 ```
 
 The following is displayed:
@@ -164,7 +173,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 For instance:
 Using TDC inde:
 ```CMD
-> .\xhptdc8_info.exe -tdc=0 -fast -v
+> .\xhptdc8_info_64.exe -tdc=0 -fast -v
 ```
 
 The following is displayed:
@@ -200,7 +209,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 For instance:
 Using TDC inde:
 ```CMD
-> .\xhptdc8_info.exe -tdc=21.108 -all
+> .\xhptdc8_info_64.exe -tdc=21.108 -all
 ```
 
 The following is displayed:
