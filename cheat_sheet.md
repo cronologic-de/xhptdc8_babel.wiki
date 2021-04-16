@@ -1,5 +1,5 @@
 # github Action
-## commit files
+## Commit files
 ### Usage of `--force` 
 Always use this flag when committing binary files. This is to resolve the issue when committing files like `.exe` for example:
 > Your local changes to the following files will be overwritten by merge
