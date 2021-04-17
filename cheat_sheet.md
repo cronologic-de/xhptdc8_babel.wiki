@@ -45,7 +45,7 @@ then, go to step #2
 
 2. Check you didn't write either of them with _leading or trailing spaces_. You can display the values to check. 
 
-Useful Links: [here](https://youtrack.jetbrains.com/issue/GO-9093)
+Useful Links: [here](https://youtrack.jetbrains.com/issue/GO-9093), [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
 ### Set `gcc` compiler 
 In order to build `x86` or `x64` versions of the application, with `CGO` support, one simple way is to change the `gcc` compiler in the path. To do that, you simply:
@@ -94,6 +94,8 @@ If you are building `x64`, you need to remove _F:\Work\msys64\mingw64\x86_64-w64
 set PATH=C:\Windows\system32; <<more paths>>; C:\Users\basse\go\bin;F:\Work\msys64\mingw64\bin;
 ```
 
+Useful Links: [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
+
 ### Use platform-specific application libraries with CGO
 For our xHPTDC8 driver, we have two libraries: 
 1. xhptdc8_driver.lib for x86 platform.
@@ -112,7 +114,7 @@ import "C"
 
 Using the library version corresponding to the build constraint mentioned after `#cgo` directive.
 
-Useful Links: [here](https://golang.org/cmd/cgo/)
+Useful Links: [here](https://golang.org/cmd/cgo/), [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
 ### Errors related to C compiler, when using #cgo
 
@@ -162,6 +164,8 @@ go env CGO_ENABLED
 
 Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#errors-related-to-c-compiler-when-using-cgo)
 
+All steps are found in [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
+
 ### Error cannot find -l _library_ for 386 Build
 Getting an error like:
 ```CMD
@@ -175,6 +179,6 @@ When building go code for 386, even after installing `gcc`, this error will most
 
 x64 MinGW compilers installation is sometimes tricky, as you find the folder `x86_64-w64-mingw32` installed in a folder like _F:\Work\msys64\mingw64\x86_64-w64-mingw32_, but it doesn't really have the 386 libraries nor gcc.exe Win32 on it. In this case you need to install a pure MinGW32.
 
-Useful Links: [MinGW32 for x64 Platforms](http://winlibs.com/)
+Useful Links: [MinGW32 for x64 Platforms](http://winlibs.com/), [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
  
