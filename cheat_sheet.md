@@ -166,7 +166,7 @@ Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_s
 
 All steps are found in [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
-4. **User correct `CGO` directives and `import "C"`**
+4. **You use `import "C"` & the correct `CGO` directives/libraries**
 In go code, like:
 ```Go
 /*
