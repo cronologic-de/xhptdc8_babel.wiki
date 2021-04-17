@@ -178,7 +178,7 @@ In go code, like:
 import "C"
 ``` 
 
-Useful Links: [her](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#use-platform-specific-application-libraries-with-cgo), [CGO](https://golang.org/pkg/cmd/cgo/)
+Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#use-platform-specific-application-libraries-with-cgo), [CGO](https://golang.org/pkg/cmd/cgo/)
 
 ### Error cannot find -l _library_ for 386 Build
 Getting an error like:
