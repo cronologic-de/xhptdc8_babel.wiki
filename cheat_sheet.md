@@ -42,5 +42,6 @@ windows/386
 ```
 then, go to step #2
 
-2. Check you didn't write either of them with spaces. You can display the values 
+2. Check you didn't write either of them with spaces. You can display the values to check. 
+
 Useful Links: [here](https://youtrack.jetbrains.com/issue/GO-9093)
