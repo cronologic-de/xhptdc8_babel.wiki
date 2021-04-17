@@ -121,7 +121,7 @@ You can get errors like:
 # xhptdc8_info/xhptdc8_info_display
 xhptdc8_info_display\utilities.go:20:34: undefined: Crono_int_t
 xhptdc8_info_display\utilities.go:20:58: undefined: Crono_float_t
-```CMD
+```
 
 Or,
 ```CMD
