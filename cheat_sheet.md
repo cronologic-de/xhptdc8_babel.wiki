@@ -105,7 +105,7 @@ Beside setting the environment to build properly for both `gcc` and Go env, the 
 ```Go
 /*
 	#cgo CFLAGS: -Wall -g -I../../../../lib/include/
-	#cgo 386   LDFLAGS: -L./ -l:../../../../lib/x86dummy/xhptdc8_driver
+	#cgo 386   LDFLAGS: -L./ -l:../../../../lib/x86dummy/xhptdc8_driver.lib
 	#cgo amd64 LDFLAGS: -L./ -l:../../../../lib/x64dummy/xhptdc8_driver_64.lib
 	#include "xhptdc8_interface.h"
 */
