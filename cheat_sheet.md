@@ -166,6 +166,20 @@ Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_s
 
 All steps are found in [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
+4. User correct `CGO` directives and `import "C"`
+In go code, like:
+```Go
+/*
+	#cgo CFLAGS: -Wall -g -I../../../../lib/include/
+	#cgo 386   LDFLAGS: -L./ -l:../../../../lib/x86dummy/xhptdc8_driver
+	#cgo amd64 LDFLAGS: -L./ -l:../../../../lib/x64dummy/xhptdc8_driver_64.lib
+	#include "xhptdc8_interface.h"
+*/
+import "C"
+``` 
+
+Useful Links: [her](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#use-platform-specific-application-libraries-with-cgo)
+
 ### Error cannot find -l _library_ for 386 Build
 Getting an error like:
 ```CMD
