@@ -135,7 +135,8 @@ In this case, just make sure you have set `CGO_ENABLED=1` to solve it all.
 ### Build Go code that uses CGO and Custom Library
 If you have Go code that uses your custom libraries and uses CGO, you should make sure that:
 
-1. You have the proper `gcc` compiler on the path.
+1. **You have the proper `gcc` compiler on the path**.
+
 Check gcc version using:
 ```CMD
 gcc --version
@@ -143,7 +144,8 @@ gcc --version
 
 Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#set-gcc-compiler). 
 
-2. Set the proper `GOOS/GOARCH` combination to go environment to match the target platform you are building your code for.
+2. **You've set the proper `GOOS/GOARCH`** combination to go environment to match the target platform you are building your code for.
+
 Check them in go environment settings using:
 ```CMD
 go env GOOS GOARCH
@@ -151,10 +153,12 @@ go env GOOS GOARCH
 
 Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#error-unsupported-goosgoarch-pair).
 
-3. Make sure `CGO_ENABLED=1'.
+3. **You have `CGO_ENABLED=1'**
+
 Check it in go environment settings using:
 ```CMD
 go env CGO_ENABLED
 ```
 
-Useful Links: [here]() 
+Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#errors-related-to-c-compiler-when-using-cgo)
+ 
