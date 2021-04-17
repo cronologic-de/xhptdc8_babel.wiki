@@ -166,7 +166,7 @@ Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_s
 
 All steps are found in [Steps building CGO for both x86 & x64](https://github.com/cronologic-de/xhptdc8_babel/blob/main/.github/workflows/infoTool_build.yml)
 
-4. User correct `CGO` directives and `import "C"`
+4. **User correct `CGO` directives and `import "C"`**
 In go code, like:
 ```Go
 /*
@@ -178,7 +178,7 @@ In go code, like:
 import "C"
 ``` 
 
-Useful Links: [her](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#use-platform-specific-application-libraries-with-cgo)
+Useful Links: [her](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#use-platform-specific-application-libraries-with-cgo), [CGO](https://golang.org/pkg/cmd/cgo/)
 
 ### Error cannot find -l _library_ for 386 Build
 Getting an error like:
