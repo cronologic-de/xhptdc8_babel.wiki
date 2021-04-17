@@ -52,7 +52,7 @@ In order to build `x86` or `x64` versions of the application, with `CGO` support
 1. Make sure you have the corresponding `gcc` compiler installed, and get its `bin` path, e.g. 
 for `x86`:
 ```CMD
-F:\Work\msys64\mingw64\x86_64-w64-mingw32\bin
+F:\Work\mingw32\bin
 ```
 
 With gcc version:
@@ -161,4 +161,20 @@ go env CGO_ENABLED
 ```
 
 Useful Links: [here](https://github.com/cronologic-de/xhptdc8_babel/wiki/cheat_sheet#errors-related-to-c-compiler-when-using-cgo)
+
+### Error cannot find -l _library_ for 386 Build
+Getting an error like:
+```CMD
+# runtime/cgo
+F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: skipping incompatible F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/lib/libmingwthrd.a when searching for -lmingwthrd
+F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: skipping incompatible F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/lib\libmingwthrd.a when searching for -lmingwthrd
+F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: skipping incompatible F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/lib/libmingwthrd.a when searching for -lmingwthrd
+F:/Work/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/10.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -lmingwthrd
+```
+When building go code for 386, even after installing `gcc`, this error will most probably mean that the `gcc` is of x64 version and you need to make sure that the x86 (386) version is installed and is set to the windows path.
+
+x64 MinGW compilers installation is sometimes tricky, as you find the folder `x86_64-w64-mingw32` installed in a folder like _F:\Work\msys64\mingw64\x86_64-w64-mingw32_, but it doesn't really have the 386 libraries nor gcc.exe Win32 on it. In this case you need to install a pure MinGW32.
+
+Useful Links: [MinGW32 for x64 Platforms](http://winlibs.com/)
+
  
