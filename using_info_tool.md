@@ -300,3 +300,8 @@ temperature_info of xHPTDC8 serial 21.108 at index 0
                           End of Application
 -----------------------------------------------------------------------------
 ```
+### Running from PowerShell
+When running from PowerShell, board serial should be enclosed within two Single quotations, e.g.
+```CMD
+.\xhptdc8_info_64.exe -tdc='20.277' -param
+```
