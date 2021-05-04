@@ -6,11 +6,15 @@ If you want to build the project, please refer to [Info-Tool ReadMe](https://git
 
 # Run the Application
 ## Prerequisites
-1. `xhptdc8_driver_64.DLL` is either on the %PATH% of the system, or in the same folder of `xhptdc8_info_64.exe`
+1. `xhptdc8_driver_64.DLL` is either on the %PATH% of the system, or in the same folder of `xhptdc8_info.exe`/`xhptdc8_info_64.exe`
 ## Run
 Just run from Windows command line:
 ```CMD
 .\xhptdc8_info_64.exe
+```
+Or, for 32Bit Windows:
+```CMD
+.\xhptdc8_info.exe
 ```
 
 # Command-line Options 
