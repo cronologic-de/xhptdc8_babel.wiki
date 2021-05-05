@@ -32,7 +32,6 @@ Usage:
           -temp         show temperature_info
           -temperature  show_temperature_info
           -fast         show fast_info
-          -param        show param_info
           -clock        show clock_info
           -all          show all infos structures
           -h            show this help
@@ -72,7 +71,6 @@ Usage:
           -temp         show temperature_info
           -temperature  show_temperature_info
           -fast         show fast_info
-          -param        show param_info
           -clock        show clock_info
           -all          show all infos structures
           -h            show this help
@@ -262,13 +260,6 @@ fast_info of xHPTDC8 serial 21.108 at index 0
   "pcie_max_payload": 0,
   "state": 0
 }
-param_info of xHPTDC8 serial 21.108 at index 0
-{
-  "binsize": 0,
-  "channels": 8,
-  "channel_mask": 0,
-  "total_buffer": 0
-}
 static_info of xHPTDC8 serial 21.108 at index 0
 {
   "board_id": 10,
@@ -303,7 +294,7 @@ temperature_info of xHPTDC8 serial 21.108 at index 0
 ### Running from PowerShell
 When running from PowerShell, board serial should be enclosed within two Single quotations, e.g.
 ```CMD
-.\xhptdc8_info_64.exe -tdc='20.277' -param
+.\xhptdc8_info_64.exe -tdc='20.277' -temp
 ```
 Otherwise, you might get an error:
 ```CMD
