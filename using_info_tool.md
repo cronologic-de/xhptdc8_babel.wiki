@@ -305,3 +305,7 @@ When running from PowerShell, board serial should be enclosed within two Single 
 ```CMD
 .\xhptdc8_info_64.exe -tdc='20.277' -param
 ```
+Otherwise, you might get an error:
+```CMD
+Error: Board index entered < 20 > is out of bound.
+```
