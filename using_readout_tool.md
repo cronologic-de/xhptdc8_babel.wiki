@@ -1,5 +1,5 @@
 # About
-Illustrates how to use the info tool `xhptdc_readout.exe`.
+Illustrates how to use the Readout tool `xhptdc_readout.exe`.
 
 # Build the Project
 If you want to build the project, please refer to [Readout Tool ReadMe](https://github.com/cronologic-de/xhptdc8_babel/blob/main/rust/readout/README.md).
