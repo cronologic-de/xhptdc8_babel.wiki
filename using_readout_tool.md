@@ -6,7 +6,10 @@ If you want to build the project, please refer to [Readout Tool ReadMe](https://
 
 # Run the Application
 ## Prerequisites
-Just run from Windows command line:
+- The following files are needed to be copied to exe directory or to be on the PATH, carefully select the DLL corresponding to the same platform you are running the tool on:
+  * xhptdc8_util.dll/xhptdc8_util_64.dll
+  * xhptdc8_driver.dll/xhptdc8_driver_64.dll
+- Just run from Windows command line:
 ```CMD
 .\xhptdc8_readout_64.exe
 ```
