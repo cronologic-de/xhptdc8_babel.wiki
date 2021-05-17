@@ -83,3 +83,18 @@ Cleaning up... Done
                           End of Application
 -----------------------------------------------------------------------------
 ```
+
+### With Parameters
+For this command:
+```CMD
+xhptdc8_readout -c C:\Temp\yaml1 -f=10 -b -o MyFileName -n 50000
+```
+The following will be done:
+| Parameter | Default Value | Notes | 
+| ------- | ------ | ------ |
+| File Format | binary   | Because of the `-b` flag |
+| Output File Name | MyFileName0001.dat to MyFileName0010.dat |  `.dat` because of `-b`, 10 files because of `-f=10` |
+| Configuration Files | C:\Temp\yaml1 | Applying configuration from yaml1 on default configuration |
+| Hits Number | 50,000 | 50,000 per file, for 10 files |
+| Files Number | 10 | From MyFileName0001 to MyFileName0010 | 
+
