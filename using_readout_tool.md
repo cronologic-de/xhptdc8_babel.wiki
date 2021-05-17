@@ -15,3 +15,70 @@ Or, for 32Bit Windows:
 .\xhptdc8_readout.exe
 ```
 
+# Command-line Options 
+## Usage
+
+```CMD
+-----------------------------------------------------------------------------
+                 xHPTDC8 Readout Tool Application
+-----------------------------------------------------------------------------
+
+Initializing xHPTDC8 device... Done
+xHPTDC8 Readout Tool 1.0
+Where users can gather data directly from the device to test it without having to write specific code.
+
+USAGE:
+    xhptdc8_readout.exe [FLAGS] [OPTIONS]
+
+FLAGS:
+    -b, --binary     The content of the TDCHit structure bit by bit, so 96 bits per hit. Default is csv.
+        --csv        (Default) One line of text per hit, seperated by commas, "time, channel, type, bin"
+    -l, --log        Enable to display log message.
+    -h, --help       Prints help information
+    -V, --version    Prints version information
+
+OPTIONS:
+    -c, --config <YAML_FILE>...    A list of YAML files for the configuration.
+    -f, --filesno <NUMBER>         The number of files to be written. Default is 0.
+    -n, --hitsno <HITS_NUMBER>     The number of hits per file. Default is 10,000.
+    -o, --output <FILE>            The file to which the output will be written. Default is "output.csv"
+```
+
+## Examples
+
+### Nothing specified 
+If nothing is passed to the application command line, then the following will be displayed:
+1. All installed devices serials.
+2. The tool will read hits using default values:
+| Parameter | Default Value |
+| ------- |------ |
+| File Format | csv   |
+| Output File Name | output.csv  |
+| Configuration Files | None |
+| Hits Number | 10,000 |
+| Files Number | 1 |
+
+For instance:
+```CMD
+xhptdc8_readout.exe
+```
+
+The following will be displayed:
+```CMD
+-----------------------------------------------------------------------------
+                 xHPTDC8 Readout Tool Application
+-----------------------------------------------------------------------------
+
+Initializing xHPTDC8 device... Done
+
+Installed Devices Serials for TDC(s): 1
+1) index 0: xHPTDC8 serial 21.108
+
+Configuring device using default configuration...Done
+████████████████████████████████████████████████████████████████████████████████████████████████████████████████ 100/100
+
+Cleaning up... Done
+-----------------------------------------------------------------------------
+                          End of Application
+-----------------------------------------------------------------------------
+```
