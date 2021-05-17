@@ -47,9 +47,9 @@ OPTIONS:
 ## Examples
 
 ### Nothing specified 
-If nothing is passed to the application command line, then the following will be displayed:
-1. All installed devices serials.
-2. The tool will read hits using default values:
+If nothing is passed to the application command line:
+1. All installed devices serials will be displayed.
+2. Hits will be read from the device using default values:
 
 | Parameter | Default Value |
 | ------- | ------ |
