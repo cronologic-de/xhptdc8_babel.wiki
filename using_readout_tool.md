@@ -50,8 +50,9 @@ OPTIONS:
 If nothing is passed to the application command line, then the following will be displayed:
 1. All installed devices serials.
 2. The tool will read hits using default values:
+
 | Parameter | Default Value |
-| ------- |------ |
+| ------- | ------ |
 | File Format | csv   |
 | Output File Name | output.csv  |
 | Configuration Files | None |
