@@ -84,7 +84,7 @@ static_info of xHPTDC8 serial 21.108 at index 0
   "size": 80,
   "version": 1,
   "board_id": 10,
-  "driver_revision": 18,
+  "driver_revision": "0.0.18",
   "driver_build_revision": 1,
   "firmware_revision": 0,
   "board_revision": 0,
@@ -134,7 +134,7 @@ Installed Devices Serials for 1 TDC(s):
 static_info of xHPTDC8 serial 21.108 at index 0
 {
   "board_id": 10,
-  "driver_revision": 18,
+  "driver_revision": "0.0.18",
   "driver_build_revision": 1,
   "firmware_revision": 0,
   "board_revision": 0,
@@ -264,7 +264,7 @@ fast_info of xHPTDC8 serial 21.108 at index 0
 static_info of xHPTDC8 serial 21.108 at index 0
 {
   "board_id": 10,
-  "driver_revision": 18,
+  "driver_revision": "0.0.18",
   "driver_build_revision": 1,
   "firmware_revision": 0,
   "board_revision": 0,
