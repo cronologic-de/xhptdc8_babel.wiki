@@ -91,12 +91,13 @@ static_info of xHPTDC8 serial 21.108 at index 0
   "board_configuration": 0,
   "subversion_revision": 0,
   "chip_id": [
-    32784,
-    32784
+    "0x8010",
+    "0x8010"
   ],
   "board_serial": 21.108,
-  "flash_serial_high": 0,
-  "flash_serial_low": 0,
+  "flash_serial_high": "0x0",
+  "flash_serial_low": "0x0",
+
   "flash_valid": 0,
   "calibration_date": "2020-01-01 00:00"
 }
@@ -140,12 +141,12 @@ static_info of xHPTDC8 serial 21.108 at index 0
   "board_configuration": 0,
   "subversion_revision": 0,
   "chip_id": [
-    32784,
-    32784
+    "0x8010",
+    "0x8010"
   ],
   "board_serial": 21.108,
-  "flash_serial_high": 0,
-  "flash_serial_low": 0,
+  "flash_serial_high": "0x0",
+  "flash_serial_low": "0x0",
   "flash_valid": 0,
   "calibration_date": "2020-01-01 00:00"
 }
@@ -270,12 +271,12 @@ static_info of xHPTDC8 serial 21.108 at index 0
   "board_configuration": 0,
   "subversion_revision": 0,
   "chip_id": [
-    32784,
-    32784
+    "0x8010",
+    "0x8010"
   ],
   "board_serial": 21.108,
-  "flash_serial_high": 0,
-  "flash_serial_low": 0,
+  "flash_serial_high": "0x0",
+  "flash_serial_low": "0x0",
   "flash_valid": 0,
   "calibration_date": "2020-01-01 00:00"
 }
