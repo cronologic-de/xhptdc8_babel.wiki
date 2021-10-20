@@ -113,7 +113,7 @@ If only a TDC is specified with no other options, then the following will be dis
 2. Only static info of the selected board is displayed.
 
 For instance:
-Using TDC inde:
+Using TDC index (starting at 0) in the list:
 ```CMD
 >.\xhptdc8_info_64.exe -tdc=0
 ```
@@ -161,7 +161,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed.
 
 For instance:
-Using TDC inde:
+Using TDC index (starting at 0) in the list:
 ```CMD
 >.\xhptdc8_info_64.exe -tdc=0 -fast
 ```
@@ -195,7 +195,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed, with `size` and `version` displayed.
 
 For instance:
-Using TDC inde:
+Using TDC index (starting at 0) in the list:
 ```CMD
 > .\xhptdc8_info_64.exe -tdc=0 -fast -v
 ```
@@ -231,7 +231,7 @@ If a TDC is specified with one structure (e.g. _fast_info_), then the following 
 2. All the information of the selected structure are displayed.
 
 For instance:
-Using TDC inde:
+Using TDC index (starting at 0) in the list:
 ```CMD
 > .\xhptdc8_info_64.exe -tdc=21.108 -all
 ```
