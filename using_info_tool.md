@@ -301,3 +301,9 @@ Otherwise, you might get an error:
 ```CMD
 Error: Board index entered < 20 > is out of bound.
 ```
+
+---
+
+## Additional Information
+### Commandline Flags Formats
+Commandline parser is based on [`flag` Go Standard Library](https://pkg.go.dev/flag), all formats supported by `flag` are supported consequently by the application.
