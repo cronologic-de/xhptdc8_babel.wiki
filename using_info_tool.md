@@ -38,6 +38,9 @@ Usage:
           -d            output requested data in JSON only with no headers
 ```
 
+* `[TDC]` can have more than one TDC, e.g. `-tdc=0 -tdc=1` displays the options in `[flags]` for _both _the TDCs of indices `0` and `1` installed on the machine. 
+* If no `[TDC]` specified in the command line, then the `[flag]` options will be displayed for all the TDCs installed on the machine.
+
 ## Examples
 ### Nothing specified 
 If nothing is passed to the application command line, then the following will be displayed:
@@ -49,7 +52,7 @@ For instance:
 >.\xhptdc8_info_64.exe
 ```
 
-The following will be displayed:
+The following will be displayed, for one device installed on the machine:
 ```CMD
 -----------------------------------------------------------------------------
                xHPTDC8 Information Utility Application
@@ -155,59 +158,27 @@ static_info of xHPTDC8 serial 21.108 at index 0
 -----------------------------------------------------------------------------
 ```
 
-### TDC is specified with one structure
-If a TDC is specified with one structure (e.g. _fast_info_), then the following will be displayed:
+### TDC is specified with `-v`
+If the flag `-v` is passed in the command line, then the following will be displayed:
 1. All xHPTDC8 are listed, sorted by serial number.
-2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed.
+2. The selected structures (e.g. _fast_info_ and _temp_) are displayed **with `size` and `version`**.
 
 For instance:
 Using TDC index (starting at 0) in the list:
 ```CMD
->.\xhptdc8_info_64.exe -tdc=0 -fast
+> .\xhptdc8_info_64.exe -fast -temp -v
 ```
 
-The following is displayed:
+The following is displayed, for two devices installed on the machine:
 ```CMD
+Info: No device selected, will print information for all installed devices.
 -----------------------------------------------------------------------------
                xHPTDC8 Information Utility Application
 -----------------------------------------------------------------------------
 
-Installed Devices Serials for 1 TDC(s):
+Installed Devices Serials for 2 TDC(s):
 1 ) index: 0 xHPTDC8 serial 21.108
-
-fast_info of xHPTDC8 serial 21.108 at index 0
-{
-  "fpga_rpm": 0,
-  "alerts": 0,
-  "pcie_pwr_mgmt": 0,
-  "pcie_link_width": 1,
-  "pcie_max_payload": 0,
-  "state": 0
-}
------------------------------------------------------------------------------
-                          End of Application
------------------------------------------------------------------------------
-```
-
-### TDC is specified with one structure, and with `-v`
-If a TDC is specified with one structure (e.g. _fast_info_), then the following will be displayed:
-1. All xHPTDC8 are listed, sorted by serial number.
-2. Only the information of the selected structure (e.g. _fast_info_) of the selected board is displayed, with `size` and `version` displayed.
-
-For instance:
-Using TDC index (starting at 0) in the list:
-```CMD
-> .\xhptdc8_info_64.exe -tdc=0 -fast -v
-```
-
-The following is displayed:
-```CMD
------------------------------------------------------------------------------
-               xHPTDC8 Information Utility Application
------------------------------------------------------------------------------
-
-Installed Devices Serials for 1 TDC(s):
-1 ) index: 0 xHPTDC8 serial 21.108
+2 ) index: 1 xHPTDC8 serial 20.208
 
 fast_info of xHPTDC8 serial 21.108 at index 0
 {
@@ -220,9 +191,40 @@ fast_info of xHPTDC8 serial 21.108 at index 0
   "pcie_max_payload": 0,
   "state": 0
 }
+temperature_info of xHPTDC8 serial 21.108 at index 0
+{
+  "size": 16,
+  "version": 3,
+  "tdc": [
+    46.3,
+    46.3
+  ],
+  "fpga": 0
+}
+fast_info of xHPTDC8 serial 20.208 at index 1
+{
+  "size": 32,
+  "version": 2,
+  "fpga_rpm": 0,
+  "alerts": 0,
+  "pcie_pwr_mgmt": 0,
+  "pcie_link_width": 1,
+  "pcie_max_payload": 0,
+  "state": 0
+}
+temperature_info of xHPTDC8 serial 20.208 at index 1
+{
+  "size": 16,
+  "version": 3,
+  "tdc": [
+    46.3,
+    46.3
+  ],
+  "fpga": 0
+}
 -----------------------------------------------------------------------------
                           End of Application
------------------------------------------------------------------------------
+-----------------------------------------------------------------------------```
 ```
 
 ### TDC is specified with `-all`
